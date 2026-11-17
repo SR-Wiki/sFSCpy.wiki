@@ -35,7 +35,6 @@ Use the **MATLAB implementation as the numerical reference** when investigating 
 
 ## Citation and licensing
 
-Use the manuscript's final bibliographic information after publication. Consult the **repository LICENSE and README** for the applicable software and non-commercial-use statements before redistributing or modifying code. Do not infer a license or a manuscript DOI from this Wiki.
 
 ---
 
