@@ -48,4 +48,4 @@ The function returns a `FourierCorrelationData` object or a list of objects. The
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCpy/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCpy)
+[Wiki home](https://github.com/SR-Wiki/sFSCpy/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCpy)

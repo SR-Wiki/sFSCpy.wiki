@@ -1,14 +1,14 @@
 # Getting started — Python
 
-This guide is for **srFRCpy**, whose public functions operate on NumPy arrays. Pixel/voxel spacing is **explicitly supplied by the caller** and is **not** automatically read from Fiji *Image Properties* or TIFF metadata.
+This guide is for **sFSCpy**, whose public functions operate on NumPy arrays. Pixel/voxel spacing is **explicitly supplied by the caller** and is **not** automatically read from Fiji *Image Properties* or TIFF metadata.
 
 ## Installation
 
 Tested environment in the current README: **Windows 10, Python 3.10.0**. The documented package ranges include **NumPy `>=2.0,<2.3`**, SciPy `>=1.14,<1.16`, scikit-image `>=0.24,<0.26`, and Matplotlib `>=3.9,<3.11`. Use the complete project `requirements.txt` for the other dependencies rather than installing only NumPy.
 
 ```bash
-git clone https://github.com/SR-Wiki/srFRCpy.git
-cd srFRCpy
+git clone https://github.com/SR-Wiki/sFSCpy.git
+cd sFSCpy
 conda create -n srFRC python=3.10
 conda activate srFRC
 python -m pip install --upgrade pip
@@ -59,10 +59,10 @@ Replace `image.tif`, `volume.tif` and the spacing values with your own data. Use
 
 ## Included notebooks and sample data
 
-The repository `demos/` directory contains `sFRC_demo.ipynb`, `sFSC_demo.ipynb`, and `srFRC_demo.ipynb`. Download the [shared example data](https://github.com/SR-Wiki/srFRCj/releases/download/v1.0/example_data.zip), extract it into `example_data/` in the repository root, and adjust notebook paths and spacing. Numerical functions themselves do **not** save result files; notebook export cells handle that.
+The repository `demos/` directory contains `sFRC_demo.ipynb`, `sFSC_demo.ipynb`, and `srFRC_demo.ipynb`. Download the [shared example data](https://github.com/SR-Wiki/sFSCj/releases/download/v1.0/example_data.zip), extract it into `example_data/` in the repository root, and adjust notebook paths and spacing. Numerical functions themselves do **not** save result files; notebook export cells handle that.
 
-For the complete options see the repository [advanced parameter documentation](https://github.com/SR-Wiki/srFRCpy/blob/main/docs/advancedParameters.md).
+For the complete options see the repository [advanced parameter documentation](https://github.com/SR-Wiki/sFSCpy/blob/main/docs/advancedParameters.md).
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCpy/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCpy)
+[Wiki home](https://github.com/SR-Wiki/sFSCpy/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCpy)

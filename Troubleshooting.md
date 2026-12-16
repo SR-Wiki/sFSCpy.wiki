@@ -30,4 +30,4 @@ Open `.ipynb` with JupyterLab or VS Code and select the correct environment. Not
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCpy/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCpy)
+[Wiki home](https://github.com/SR-Wiki/sFSCpy/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCpy)

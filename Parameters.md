@@ -21,8 +21,8 @@ Python entry-point names use **snake_case**, and spacing is always in **nm**. Th
 
 `monitor_change` disables batch and compares background choices for the first image/pair. Python plots only the first frame/pair even when all are processed. Data readers must preserve `(T,Y,X)` versus `(Z,Y,X)` as appropriate.
 
-For the exact options and returned types see [advancedParameters.md](https://github.com/SR-Wiki/srFRCpy/blob/main/docs/advancedParameters.md) and the entry-point docstrings in `src/`.
+For the exact options and returned types see [advancedParameters.md](https://github.com/SR-Wiki/sFSCpy/blob/main/docs/advancedParameters.md) and the entry-point docstrings in `src/`.
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCpy/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCpy)
+[Wiki home](https://github.com/SR-Wiki/sFSCpy/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCpy)

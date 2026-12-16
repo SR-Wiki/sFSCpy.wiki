@@ -8,7 +8,7 @@ The manuscript discusses the limitations of comparing separate acquisitions, dir
 
 ## Example data and demos
 
-The repository examples use shared datasets from [srFRCj releases](https://github.com/SR-Wiki/srFRCj/releases/download/v1.0/example_data.zip). Use the version of the dataset and demo that matches the version of the code being tested. The manuscripts' images and figure panels are not necessarily included in the minimal release archive.
+The repository examples use shared datasets from [sFSCj releases](https://github.com/SR-Wiki/sFSCj/releases/download/v1.0/example_data.zip). Use the version of the dataset and demo that matches the version of the code being tested. The manuscripts' images and figure panels are not necessarily included in the minimal release archive.
 
 ## Essential metadata for a reproducible result
 
@@ -29,13 +29,13 @@ Use the **MATLAB implementation as the numerical reference** when investigating 
 
 ## Links
 
-- [MATLAB repository](https://github.com/SR-Wiki/srFRCm)
-- [Python repository](https://github.com/SR-Wiki/srFRCpy)
-- [Fiji/ImageJ repository](https://github.com/SR-Wiki/srFRCj)
+- [MATLAB repository](https://github.com/SR-Wiki/sFSCm)
+- [Python repository](https://github.com/SR-Wiki/sFSCpy)
+- [Fiji/ImageJ repository](https://github.com/SR-Wiki/sFSCj)
 
 ## Citation and licensing
 
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCpy/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCpy)
+[Wiki home](https://github.com/SR-Wiki/sFSCpy/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCpy)
